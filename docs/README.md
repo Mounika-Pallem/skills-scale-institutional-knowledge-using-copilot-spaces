@@ -2,21 +2,21 @@
 
 ## Overview
 
-OctoAcme manages projects through a lightweight lifecycle: initiate work by validating the business need, aligning stakeholders, and agreeing on success measures; plan by defining scope, milestones, backlog, risks, and dependencies; execute iteratively with clear ownership, regular status updates, testing, and reviews; release with deployment checks, verification, and rollback readiness; and close with a retrospective that turns learnings into tracked improvements. Teams use project boards and shared artifacts to maintain visibility, escalate blockers, and communicate progress.
+OctoAcme manages projects through a lightweight lifecycle: initiation validates the business need and success measures; planning defines scope, milestones, backlog items, risks, and dependencies; execution delivers iterative increments through a visible project board and regular reviews; release includes CI checks, staging verification, deployment, rollback readiness, and stakeholder communication; and closeout uses retrospectives to turn lessons into tracked improvements.
 
-Delivery follows a clear rhythm of daily standups, weekly delivery or PM–Product syncs, milestone demos, and stakeholder updates. Work is tracked through a project board from Backlog to Done, with pull requests that include issue links and acceptance criteria. Risks and dependencies are maintained in a shared register and escalated through team, PM/Product Lead, and sponsor levels as needed.
+The Project Manager coordinates delivery, schedules, risks, dependencies, and communications. The Product Manager defines outcomes, priorities, and success metrics. Developers build and test features, participate in planning and reviews, and identify technical risks. QA validates acceptance criteria and quality. Stakeholders provide input and approvals.
 
-Clear role ownership supports consistent execution: the Project Manager coordinates schedules, risks, dependencies, meetings, documentation, and communications; the Product Manager defines outcomes, prioritizes work, and measures success; Developers implement and test features and identify technical risks; QA/Testing validates acceptance criteria and quality; and stakeholders provide input and approvals. Customer-first, iterative delivery, data-informed decisions, and psychological safety guide the team approach.
+Delivery teams use daily standups, weekly delivery or PM–Product syncs, demos, and milestone reviews to report progress and escalate blockers. Risks and dependencies are maintained in a shared risk register and discussed through team, PM, Product Lead, and sponsor escalation paths. Status communications should identify progress, next steps, risks, decisions needed, and expected timelines.
 
-Quality is embedded throughout delivery through unit and integration tests, critical-flow smoke tests, CI linting and test runs, security scanning, small pull requests, and manual QA when needed. Releases require passing checks and acceptance criteria, deployment verification, rollback or mitigation plans, and stakeholder communication. Retrospectives capture improvements as action items with owners and due dates, supporting continuous, measurable improvement.
+Quality is built into execution through small pull requests, automated unit and integration tests, linting, security scans, smoke tests for critical flows, manual QA when needed, and required review before merging. Release readiness requires acceptance criteria to be met, passing CI and security checks, rollback plans, release notes, and post-deployment verification. Retrospective actions receive owners and due dates and are reviewed for follow-through.
 
 ## Process documents
 
 - [Project Management Overview](octoacme-project-management-overview.md) — principles, roles, lifecycle, and key artifacts.
 - [Project Initiation Guide](octoacme-project-initiation.md) — validate and authorize new work and align stakeholders.
 - [Project Planning](octoacme-project-planning.md) — turn approved work into an actionable plan and prioritized backlog.
-- [Execution and Tracking](octoacme-execution-and-tracking.md) — coordinate day-to-day delivery, quality, progress, and escalation.
-- [Risk Management and Communication](octoacme-risks-and-communication.md) — assess and mitigate risks, manage dependencies, and communicate status.
-- [Release and Deployment Guide](octoacme-release-and-deployment.md) — prepare, deploy, verify, and roll back releases.
-- [Retrospective and Continuous Improvement](octoacme-retrospective-and-continuous-improvement.md) — capture learnings and track improvement actions.
+- [Execution & Tracking](octoacme-execution-and-tracking.md) — coordinate day-to-day delivery, quality, progress, and escalation.
+- [Risk Management & Communication](octoacme-risks-and-communication.md) — assess and mitigate risks, manage dependencies, and communicate status.
+- [Release & Deployment Guide](octoacme-release-and-deployment.md) — prepare, deploy, verify, and roll back releases.
+- [Retrospective & Continuous Improvement](octoacme-retrospective-and-continuous-improvement.md) — capture learnings and track improvement actions.
 - [Roles and Personas](octoacme-roles-and-personas.md) — responsibilities and communication patterns for project roles.
